@@ -25,3 +25,11 @@ bash reproduce.sh
 ```
 
 Both check the dataset, create `.venv`, install the pinned packages and run `main.py`. Results are saved in `outputs/`. The CNN is slow on a CPU. GPU use needs Linux or WSL2 with an NVIDIA card, so Windows runs on the CPU. For a fresh run, move or delete `outputs/` first.
+
+## About the code
+
+The original project was written in Jupyter notebooks and small Python modules. These are kept unchanged in `legacy/` and are not needed to run the project.
+
+The code in `main.py` and `src/` is a refactor of that work, made with the help of Claude by Anthropic. I decided the code structure and the main functions in `main.py`, and I reviewed and ran all of the code. The refactor keeps my original code as intact as possible. The CNN and SVM architectures, training, and testing remain unchanged.
+
+Claude generated the plots following my direct instructions, and I checked them against the project data.
