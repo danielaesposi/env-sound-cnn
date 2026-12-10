@@ -1,0 +1,10 @@
+# Built for Python 3.12. numpy, pandas, tensorflow and keras match the CNN run (1 Dec); librosa, scikit-learn, matplotlib and scipy match the features and SVM run.
+numpy==2.0.2
+pandas==2.2.2
+librosa==0.11.0
+scikit-learn==1.6.1
+matplotlib==3.10.0
+scipy==1.16.3
+tensorflow==2.19.0
+keras==3.13.2
+tqdm==4.70.0  # not recorded in either run; newest release found, progress bars only
