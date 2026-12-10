@@ -1,10 +1,7 @@
 from pathlib import Path
 import pandas as pd
-import numpy as np
-import librosa
 import matplotlib.pyplot as plt
-from src import config, data
-from tqdm.auto import tqdm
+from src import config
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
 
 def save_figure(figure, name):

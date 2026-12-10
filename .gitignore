@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+*.pyc
+.ipynb_checkpoints/
+data/
+outputs/
+*.keras
+*.npy
+*.npz
+.venv/
