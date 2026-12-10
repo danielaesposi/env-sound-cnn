@@ -75,7 +75,7 @@ def train_new_cnn(X_train, y_train, X_val, y_val):
         epochs=config.MAX_EPOCHS,
         shuffle=True,
         callbacks=[early_stop],
-        verbose=0,
+        verbose=1,
     )
 
     return model, history
